@@ -114,6 +114,8 @@ def main():
         "relativity": 2,
         "transformers": 2,
         "percent_calculation": 3,
+        "phase_transitions": 2,
+        "thermal_calculations": 2,
         "optical_phenomena": 2,
         "percent_proportional": 4,
         "equations_inequalities": 2,
@@ -207,6 +209,8 @@ def main():
         ("physics", 7, "ru", "unit_conversion"): 1,
         ("physics", 7, "ru", "relationship_analysis"): 1,
         ("physics", 8, "ru", "magnetic_effects"): 1,
+        ("physics", 8, "ru", "phase_transitions"): 2,
+        ("physics", 8, "ru", "thermal_calculations"): 2,
     }
     context_counts = {}
     for q in questions:

@@ -1463,6 +1463,12 @@
           ]
         },
         {
+          "groupId": "thermal_calculations",
+          "containsAny": [
+            "Расчёт температуры смеси по уравнению теплового баланса"
+          ]
+        },
+        {
           "groupId": "physical_calculation",
           "containsAny": [
             "Расчёт давления тела на опору"
