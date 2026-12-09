@@ -15,7 +15,7 @@ POOL = DIAG / "skill-question-pool-draft.json"
 
 
 def normalize(text: str) -> str:
-    return re.sub(r"\\s+", " ", str(text).strip().casefold())
+    return re.sub(r"\s+", " ", str(text).strip().casefold())
 
 
 def group_for(taxonomy: dict, direction_id: str, label: str):
