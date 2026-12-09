@@ -129,10 +129,10 @@ def main():
         "unit_conversion": 3,
         "relationship_analysis": 3,
         "magnetic_effects": 3,
-        "electrostatics": 2,
+        "electrostatics": 3,
         "astrophysics": 2,
         "interference": 2,
-        "thermal_engines": 2,
+        "thermal_engines": 3,
         "computer_devices": 2,
         "computer_architecture": 2,
         "cryptography": 2,
@@ -211,6 +211,8 @@ def main():
         ("physics", 8, "ru", "magnetic_effects"): 1,
         ("physics", 8, "ru", "phase_transitions"): 2,
         ("physics", 8, "ru", "thermal_calculations"): 2,
+        ("physics", 10, "ru-2026-2027-basic", "electrostatics"): 1,
+        ("physics", 10, "ru-2026-2027-basic", "thermal_engines"): 1,
     }
     context_counts = {}
     for q in questions:
