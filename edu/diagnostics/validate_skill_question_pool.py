@@ -211,8 +211,8 @@ def main():
         ("physics", 8, "ru", "magnetic_effects"): 1,
         ("physics", 8, "ru", "phase_transitions"): 2,
         ("physics", 8, "ru", "thermal_calculations"): 2,
-        ("physics", 10, "ru-2026-2027-basic", "electrostatics"): 1,
-        ("physics", 10, "ru-2026-2027-basic", "thermal_engines"): 1,
+        ("physics", 10, "ru-2026-2027-basic", "electrostatics"): 2,
+        ("physics", 10, "ru-2026-2027-basic", "thermal_engines"): 2,
     }
     context_counts = {}
     for q in questions:
