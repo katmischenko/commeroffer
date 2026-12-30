@@ -64,6 +64,8 @@ def main():
         if not isinstance(q, dict):
             errors.append(f"{prefix}: must be an object")
             continue
+        if q.get("status") != "teacher_review_draft":
+            errors.append(f"{prefix}: status must be teacher_review_draft")
         for field in ("id", "directionId", "direction", "class", "curriculumId", "topic", "skill", "groupId", "difficulty", "type", "question", "correctText", "explanation"):
             if field not in q or q[field] in (None, ""):
                 errors.append(f"{prefix}: missing {field}")
